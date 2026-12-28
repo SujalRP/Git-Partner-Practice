@@ -1,5 +1,2 @@
-2026/12/28-14:55:38.575 5f18 Recovering log #3
-2026/12/28-14:55:38.576 5f18 Level-0 table #5: started
-2026/12/28-14:55:38.582 5f18 Level-0 table #5: 120 bytes OK
-2026/12/28-14:55:38.602 5f18 Delete type=0 #3
-2026/12/28-14:55:38.602 5f18 Delete type=3 #2
+2026/12/28-15:08:48.283 6358 Creating DB C:\Users\patil\OneDrive\Desktop\Git practise\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb since it was missing.
+2026/12/28-15:08:48.323 6358 Delete type=3 #1

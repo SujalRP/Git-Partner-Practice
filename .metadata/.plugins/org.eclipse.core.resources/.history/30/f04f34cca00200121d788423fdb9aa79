@@ -1,8 +1,0 @@
-package com.serviceHub.entities;
-
-public enum PaymentStatus {
-	PAYMENT_STATUS_PENDING, 
-	PAYMENT_STATUS_SUCCESS, 
-	PAYMENT_STATUS_FAILED, 
-	PAYMENT_STATUS_REFUNDED
-}
