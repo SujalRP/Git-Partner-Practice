@@ -1,0 +1,10 @@
+package com.serviceHub.entities;
+
+public enum PaymentMethod {
+    PAYMENT_METHOD_UPI,
+    PAYMENT_METHOD_CREDIT_CARD,
+    PAYMENT_METHOD_DEBIT_CARD,
+    PAYMENT_METHOD_NET_BANKING,
+    PAYMENT_METHOD_WALLET,
+    PAYMENT_METHOD_CASH
+}
