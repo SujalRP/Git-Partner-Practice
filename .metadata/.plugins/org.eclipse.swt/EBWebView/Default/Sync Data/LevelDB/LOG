@@ -1,2 +1,5 @@
-2026/12/28-15:08:48.239 430c Creating DB C:\Users\patil\OneDrive\Desktop\Git practise\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB since it was missing.
-2026/12/28-15:08:48.267 430c Delete type=3 #1
+2026/12/28-15:32:33.728 b2d4 Recovering log #3
+2026/12/28-15:32:33.728 b2d4 Level-0 table #5: started
+2026/12/28-15:32:33.730 b2d4 Level-0 table #5: 136 bytes OK
+2026/12/28-15:32:33.740 b2d4 Delete type=0 #3
+2026/12/28-15:32:33.740 b2d4 Delete type=3 #2
